@@ -2,6 +2,9 @@
 """Pillow texts at midnight: custody of the blanket, filed at 12:00."""
 # The cool-side flip is the pillow's whole grievance, told in one text.
 # Ends with a period as required; the custody threat is the punchline.
+# Midnight texts are never good news, even from bedding.
+# Three flips is data; the pillow has been counting all week.
+# The blanket is the only asset worth fighting over at 12 a.m.
 import os
 from pathlib import Path
 TEXT = (
